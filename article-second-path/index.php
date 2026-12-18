@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Why people take a second job | Align Finder</title>
+<title>Why people take a second job | Curate Find</title>
 <meta name="description" content="Why people in Canada add online, remote or flexible work beside a main job, family or studies, using Statistics Canada’s reasons for holding more than one job.">
 <meta name="theme-color" content="#243552">
-<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,14 +15,14 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap nav">
-<a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path fill="#f3ead8" fill-rule="evenodd" d="M50 16L82 84H66L50 42L34 84H18Z"/><path fill="#c4442f" d="M40.9 66H59.1L63 76H37Z"/></svg>Align<em>Finder</em></a>
+<a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path d="M68 27A24 24 0 1 0 68 73" fill="none" stroke="#f3ead8" stroke-width="14" stroke-linecap="round"/><circle cx="68" cy="27" r="7" fill="#c4442f"/></svg>Curate<em>Find</em></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu"><span class="bars" aria-hidden="true"></span></button>
 <ul id="nav-list"><li><a href="/">Home</a></li><li><a href="/reading/" aria-current="page">Guides</a></li><li><a href="/work-types/">Work types</a></li><li><a href="/services/">Additional work</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
 </div></header>
 <main id="main">
 <div class="page-head"><div class="wrap"><span class="eyebrow">Second jobs</span><h1>Why people take a second job</h1></div></div>
 <section><div class="wrap article">
-<p class="byline">Align Finder &middot; Last reviewed October 2026</p>
+<p class="byline">Curate Find &middot; Last reviewed October 2026</p>
 <p class="lede">A second job may offset household costs, build experience in a preferred field or fit around study, caregiving and other commitments. Results depend on hours, pay and hiring.</p>
 
 <div class="takeaways"><h2>What people told Statistics Canada</h2><ul>
@@ -53,7 +53,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="foot-grid">
-<div><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path fill="#f3ead8" fill-rule="evenodd" d="M50 16L82 84H66L50 42L34 84H18Z"/><path fill="#c4442f" d="M40.9 66H59.1L63 76H37Z"/></svg>Align<em>Finder</em></a>
+<div><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path d="M68 27A24 24 0 1 0 68 73" fill="none" stroke="#f3ead8" stroke-width="14" stroke-linecap="round"/><circle cx="68" cy="27" r="7" fill="#c4442f"/></svg>Curate<em>Find</em></a>
 <p style="margin-top:1rem;max-width:36ch">Canadian guides to remote, online and flexible work.</p></div>
 <div><h4>Guides</h4><ul>
 <li><a href="/reading/">Browse all guides</a></li>
@@ -69,9 +69,9 @@
 <li><a href="/disclaimer/">Disclaimer</a></li>
 </ul></div>
 </div>
-<div class="legal"><p>Align Finder is an independent information service and does not list jobs. Official sources set legal, tax, immigration and employment rules.</p>
-<p>&copy; 2026 Align Finder &middot; 1 Lombard Place, Winnipeg, MB R3B 0X3, Canada &middot; <a href="mailto:hello@alignfinder.com">hello@alignfinder.com</a></p></div>
-<p class="wordmark" aria-hidden="true">Align Finder</p>
+<div class="legal"><p>Curate Find is an independent information service and does not list jobs. Official sources set legal, tax, immigration and employment rules.</p>
+<p>&copy; 2026 Curate Find &middot; 400 3 Avenue SW, Calgary, AB T2P 4H2, Canada &middot; <a href="mailto:hello@curatefind.com">hello@curatefind.com</a></p></div>
+<p class="wordmark" aria-hidden="true">Curate Find</p>
 </div></footer>
 <script src="/js/main.js"></script>
 </body>

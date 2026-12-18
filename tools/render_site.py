@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 EMAIL = "hello@alignfinder.com"
-ADDRESS = "1 Lombard Place, Winnipeg, MB R3B 0X3, Canada"
+ADDRESS = "400 3 Avenue SW, Calgary, AB T2P 4H2, Canada"
 THEME = "#243552"
 
 LOGO = (
@@ -778,7 +778,7 @@ PAGES["about.html"] = page(
 </div>
 </div></section>
 <section class="alt"><div class="wrap">
-<p class="notice" style="max-width:70ch">Align Finder publishes general information rather than legal, tax or employment advice. Contact: hello@alignfinder.com. 1 Lombard Place, Winnipeg, MB R3B 0X3, Canada.</p>
+<p class="notice" style="max-width:70ch">Align Finder publishes general information rather than legal, tax or employment advice. Contact: hello@alignfinder.com. 400 3 Avenue SW, Calgary, AB T2P 4H2, Canada.</p>
 </div></section>
 """,
 )
@@ -804,7 +804,7 @@ PAGES["contact.html"] = page(
 </div>
 <div>
 <h2>Email</h2>
-<ul class="contact-list"><li><b>Questions</b><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><b>Address</b><span>1 Lombard Place<br>Winnipeg, MB R3B 0X3<br>Canada</span></li></ul>
+<ul class="contact-list"><li><b>Questions</b><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><b>Address</b><span>400 3 Avenue SW<br>Calgary, AB T2P 4H2<br>Canada</span></li></ul>
 <p class="notice">Questions are reviewed, and replies are sent as soon as possible.</p>
 </div>
 </div></section>

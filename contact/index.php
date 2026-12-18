@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact | Align Finder</title>
-<meta name="description" content="Questions about Canadian work arrangements, job searches, postings, applications, pay and employment status can be sent to Align Finder by email.">
+<title>Contact | Curate Find</title>
+<meta name="description" content="Questions about Canadian work arrangements, job searches, postings, applications, pay and employment status can be sent to Curate Find by email.">
 <meta name="theme-color" content="#243552">
-<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,13 +15,13 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap nav">
-<a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path fill="#f3ead8" fill-rule="evenodd" d="M50 16L82 84H66L50 42L34 84H18Z"/><path fill="#c4442f" d="M40.9 66H59.1L63 76H37Z"/></svg>Align<em>Finder</em></a>
+<a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path d="M68 27A24 24 0 1 0 68 73" fill="none" stroke="#f3ead8" stroke-width="14" stroke-linecap="round"/><circle cx="68" cy="27" r="7" fill="#c4442f"/></svg>Curate<em>Find</em></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu"><span class="bars" aria-hidden="true"></span></button>
 <ul id="nav-list"><li><a href="/">Home</a></li><li><a href="/reading/">Guides</a></li><li><a href="/work-types/">Work types</a></li><li><a href="/services/">Additional work</a></li><li><a href="/about/">About</a></li><li><a href="/contact/" aria-current="page">Contact</a></li></ul>
 </div></header>
 <main id="main">
 
-<div class="page-head"><div class="wrap"><span class="eyebrow">Get in touch</span><h1>Questions about remote and flexible work.</h1><p class="lede">Send a question or share feedback with Align Finder.</p></div></div>
+<div class="page-head"><div class="wrap"><span class="eyebrow">Get in touch</span><h1>Questions about remote and flexible work.</h1><p class="lede">Send a question or share feedback with Curate Find.</p></div></div>
 <section><div class="wrap split">
 <div>
 <form id="contact-form" class="form" novalidate>
@@ -32,11 +32,11 @@
 <div class="field"><label for="msg">Your question</label><textarea id="msg" required></textarea><div class="err" aria-live="polite"></div></div>
 <button class="btn btn-primary" type="submit">Submit</button>
 </form>
-<div id="form-ok" class="ok" hidden tabindex="-1" role="status"><h3>Your email message is ready.</h3><p>Review it in your email app before sending.</p><p class="ok-sub">If the app did not open, email hello@alignfinder.com.</p></div>
+<div id="form-ok" class="ok" hidden tabindex="-1" role="status"><h3>Your email message is ready.</h3><p>Review it in your email app before sending.</p><p class="ok-sub">If the app did not open, email hello@curatefind.com.</p></div>
 </div>
 <div>
 <h2>Email</h2>
-<ul class="contact-list"><li><b>Questions</b><a href="mailto:hello@alignfinder.com">hello@alignfinder.com</a></li><li><b>Address</b><span>1 Lombard Place<br>Winnipeg, MB R3B 0X3<br>Canada</span></li></ul>
+<ul class="contact-list"><li><b>Questions</b><a href="mailto:hello@curatefind.com">hello@curatefind.com</a></li><li><b>Address</b><span>400 3 Avenue SW<br>Calgary, AB T2P 4H2<br>Canada</span></li></ul>
 <p class="notice">Questions are reviewed, and replies are sent as soon as possible.</p>
 </div>
 </div></section>
@@ -44,7 +44,7 @@
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="foot-grid">
-<div><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path fill="#f3ead8" fill-rule="evenodd" d="M50 16L82 84H66L50 42L34 84H18Z"/><path fill="#c4442f" d="M40.9 66H59.1L63 76H37Z"/></svg>Align<em>Finder</em></a>
+<div><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#23402f"/><path d="M68 27A24 24 0 1 0 68 73" fill="none" stroke="#f3ead8" stroke-width="14" stroke-linecap="round"/><circle cx="68" cy="27" r="7" fill="#c4442f"/></svg>Curate<em>Find</em></a>
 <p style="margin-top:1rem;max-width:36ch">Canadian guides to remote, online and flexible work.</p></div>
 <div><h4>Guides</h4><ul>
 <li><a href="/reading/">Browse all guides</a></li>
@@ -60,9 +60,9 @@
 <li><a href="/disclaimer/">Disclaimer</a></li>
 </ul></div>
 </div>
-<div class="legal"><p>Align Finder is an independent information service and does not list jobs. Official sources set legal, tax, immigration and employment rules.</p>
-<p>&copy; 2026 Align Finder &middot; 1 Lombard Place, Winnipeg, MB R3B 0X3, Canada &middot; <a href="mailto:hello@alignfinder.com">hello@alignfinder.com</a></p></div>
-<p class="wordmark" aria-hidden="true">Align Finder</p>
+<div class="legal"><p>Curate Find is an independent information service and does not list jobs. Official sources set legal, tax, immigration and employment rules.</p>
+<p>&copy; 2026 Curate Find &middot; 400 3 Avenue SW, Calgary, AB T2P 4H2, Canada &middot; <a href="mailto:hello@curatefind.com">hello@curatefind.com</a></p></div>
+<p class="wordmark" aria-hidden="true">Curate Find</p>
 </div></footer>
 <script src="/js/main.js"></script>
 </body>
